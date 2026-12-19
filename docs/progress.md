@@ -2,6 +2,15 @@
 
 Newest first. One entry per verified task or significant decision.
 
+## 2026-12-19 — Tasks 18 and 20: gameplay video and Steam Workshop
+- **Video (18):** recorded and published by the owner: https://youtu.be/rS6AHDcpo3o
+- **Workshop (20):** https://steamcommunity.com/sharedfiles/filedetails/?id=3859245319
+  Version 1.0.0, made in Excession from the release map (SHA-256 `7eb6e507…315ccbf0`). `README.md` and `docs/PLAY.md` link to it.
+- **Playtest (owner, MCC, local mod before the upload):** "Everything looks good. Game plays good." No further detail recorded.
+- The stock `a10.map` is restored in MCC (SHA-256 verified): the swap is no longer needed to play.
+- **Learned:** Excession breaks the © symbol in descriptions (use `(c)`); Steam hides a new item until its automated
+  content check finishes.
+
 ## 2026-11-24 — Task 17: release build
 - **Built:**
   - `tools\build.ps1 -Release`: rebuilds the BSP and lighting (quality 0, stop 0.3) and leaves out the debug scripts

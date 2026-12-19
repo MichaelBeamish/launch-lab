@@ -23,9 +23,9 @@ Before starting a task, run `/plan-task <n>`.
 | 6 | Landing-platform challenge + feedback | 2 | dropped |
 | 7 | CI: repo-hygiene guard + HSC lint | 2 | done |
 | 17 | Release build: better lighting, no debug scripts, dated map + SHA-256 | 6 | done |
-| 18 | Gameplay video (owner records and edits it) | 6 | todo |
+| 18 | Gameplay video (owner records and edits it) | 6 | done |
 | 19 | 3D flythrough on the web: our generated geometry as glTF in a three.js viewer (GitHub Pages) | 6 | dropped |
-| 20 | Make it playable for MCC owners: Steam Workshop via Excession (its own Campaigns entry) | 6 | in-progress |
+| 20 | Make it playable for MCC owners: Steam Workshop via Excession (its own Campaigns entry) | 6 | done |
 
 **Scope decision (owner, 2026-11-24): the MVP is the Sky Islands world as it stands** ("no need for portals or any of
 that other stuff, let's keep this the MVP as is"). Resolved by other means or dropped:

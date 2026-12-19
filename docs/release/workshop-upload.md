@@ -53,6 +53,8 @@ Excession docs (learn.microsoft.com → Halo MCC → Excession); items marked *u
 4. Copy the Workshop page link; Claude adds it to `docs/PLAY.md` and the README.
 
 ## 5. Workshop description (paste this)
+Use `(c)`, not the © symbol: Excession saved © as a broken character in `ModInfo.json`.
+
 > **Launch Lab:** a free, fan-made singleplayer map for Halo: Combat Evolved (MCC). Climb a 3 km world of floating
 > islands by launching Warthogs with chain-reacting grenade piles, all on the original engine's physics. 10 levels,
 > themed islands, a castle at the summit, unlimited ammo, checkpoints (flashlight = save anywhere).
@@ -61,7 +63,7 @@ Excession docs (learn.microsoft.com → Halo MCC → Excession); items marked *u
 > with **"Anti-Cheat Disabled (Mods and Limited Services)"**, then Campaigns → Halo: CE → Launch Lab.
 > Guide and source: https://github.com/MichaelBeamish/launch-lab
 >
-> *Halo: The Master Chief Collection © Microsoft Corporation. Launch Lab was created under Microsoft's "Game Content
+> *Halo: The Master Chief Collection (c) Microsoft Corporation. Launch Lab was created under Microsoft's "Game Content
 > Usage Rules" using assets from Halo: The Master Chief Collection, and it is not endorsed by or affiliated with
 > Microsoft. Free and non-commercial.*
 

@@ -21,7 +21,7 @@ castle in the sky. It runs on the original game's engine and physics, so **you n
 3. Start MCC once normally, so it finishes its first-time setup, then quit.
 
 ## 3. Get Launch Lab
-1. Open the **Launch Lab page on the Steam Workshop**: *(link added when it's published)*.
+1. Open the [**Launch Lab page on the Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3859245319).
 2. Click **Subscribe**. Steam downloads it in the background. (Start MCC *after* the download finishes: MCC only
    notices new Workshop items when it starts.)
 
