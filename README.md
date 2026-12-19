@@ -11,10 +11,13 @@ challenges, all on the original engine's physics.
 - **Tools:** H1A-EK (Tool, Guerilla, Sapien, Standalone), Blender, HaloScript.
 - **Process:** spec-first tasks, ADRs, recorded playtests. See [`CLAUDE.md`](CLAUDE.md) and [`docs/`](docs/).
 
+## Watch it
+**[Gameplay video (1:10) →](https://youtu.be/rS6AHDcpo3o)**
+
 ## Play it
 **[How to play Launch Lab →](docs/PLAY.md)**: you need *Halo: Combat Evolved Anniversary* on Steam (a few dollars; it
 installs inside *Halo: The Master Chief Collection*), with the Halo CE Campaign **and** Multiplayer parts installed.
-Launch Lab will be on the **Steam Workshop** (link coming): subscribe, start MCC with "Anti-Cheat Disabled (Mods and
+Launch Lab is on the [**Steam Workshop**](https://steamcommunity.com/sharedfiles/filedetails/?id=3859245319): subscribe, start MCC with "Anti-Cheat Disabled (Mods and
 Limited Services)", then Campaigns → Halo: CE → Launch Lab. This repository contains **no game files**: only original
 scripts, the world generator, tags and documentation ([ADR 0006](docs/decisions/0006-distribution-via-steam-workshop.md)).
 
